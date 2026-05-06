@@ -76,14 +76,19 @@ button:hover {
   background: #e0e5ec;
   box-shadow: 10px 10px 25px #b8bec9, -10px -10px 25px #ffffff;
 }
-
-/* 📱 Mobile First Fix */
+/* Desktop */
 .calculator {
-  width: 95%;
-  max-width: 340px;
+  width: 320px;
 }
 
-/* 📱 Screen ko mobile jaisa feel dena */
+/* Tablet */
+@media (max-width: 768px) {
+  .calculator {
+    width: 90%;
+  }
+}
+
+/* Mobile */
 @media (max-width: 400px) {
   body {
     align-items: flex-start;
@@ -92,49 +97,17 @@ button:hover {
 
   .calculator {
     width: 95%;
-    max-width: 100%;
-    border-radius: 20px;
     padding: 15px;
-  }
-
-  .input,
-  .display {
-    font-size: 22px;
-    height: 55px;
-    border-radius: 12px;
-  }
-
-  .buttons {
-    gap: 8px;
   }
 
   button {
     height: 55px;
     font-size: 16px;
-    border-radius: 12px;
-  }
-}
-@media (max-width: 768px) {
-  .calculator {
-    width: 320px;   /* same desktop look */
   }
 
-  button {
-    width: 100px;   /* same size */
-    height: 65px;
-  }
-
-  .buttons {
-    gap: 8px;      /* same spacing */
-  }
-  
   .input,
   .display {
     font-size: 20px;
-    height: 40px;
-    width: 80%;
-    border-radius: 12px;
-    justify-content: right;
+    height: 55px;
   }
-
 }
