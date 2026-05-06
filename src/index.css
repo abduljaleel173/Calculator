@@ -84,7 +84,7 @@ button:hover {
 }
 
 /* 📱 Screen ko mobile jaisa feel dena */
-@media (max-width: 480px) {
+@media (max-width: 400px) {
   body {
     align-items: flex-start;
     padding-top: 20px;
