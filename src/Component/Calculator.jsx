@@ -7,6 +7,9 @@ const Calculator = () => {
         const handleClick = (value) => {
             setInput (input + value);
        };
+       const erase = () => {
+  setInput(input.slice(0, -1));
+};
 
        const clear =() => {
         setInput ("");
@@ -26,11 +29,15 @@ const Calculator = () => {
     readOnly
 />
 <div> 
+    
+<button onClick={clear}>C</button> 
+<button onClick={erase} className='erase'>⌫</button>
+<br />
+<br />
 <button onClick={() => handleClick("7")}>7</button>
 <button onClick={() => handleClick("8")}>8</button> 
 <button onClick={() => handleClick("9")}>9</button> 
-<button onClick={() => handleClick("/")}>/
-</button>
+<button onClick={() => handleClick("/")}>/</button>
 <br /> 
 <button onClick={() => handleClick("4")}>4</button> 
 <button onClick={() => handleClick("5")}>5</button> 
@@ -43,7 +50,8 @@ const Calculator = () => {
 <button onClick={() => handleClick("-")}>-</button> 
 <br /> 
 <button onClick={() => handleClick("0")}>0</button> 
-<button onClick={clear}>C</button> 
+<button onClick={() => handleClick(".")}>.</button>
+
 <button onClick={calculate}>=</button> 
 <button onClick={() => handleClick("+")}>+</button> 
 </div>
