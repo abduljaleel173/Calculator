@@ -29,11 +29,11 @@ const Calculator = () => {
     readOnly
 />
 <div> 
-    
+    <div className='clear'>
 <button onClick={clear}>C</button> 
 <button onClick={erase} className='erase'>⌫</button>
-<br />
-<br />
+</div>
+
 <button onClick={() => handleClick("7")}>7</button>
 <button onClick={() => handleClick("8")}>8</button> 
 <button onClick={() => handleClick("9")}>9</button> 

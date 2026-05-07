@@ -10,10 +10,10 @@ body {
   font-family: "Poppins", sans-serif;
 }
 .erase{
-  margin-left: 200px;
+  margin-left: 150px;
 }
 .input{
-  width: 100%;
+  width: 75%;
   height: 60px;
   border: none;
   border-radius: 15px;
@@ -50,11 +50,12 @@ body {
 
 /* Default button */
 button {
-  width: 100px;
+  width: 75px;
   height: 65px;
   border: none;
   border-radius: 15px;
   font-size: 18px;
+  
   cursor: pointer;
   background: #0b6af0;
   box-shadow: 5px 5px 10px #b8bec9,
@@ -79,30 +80,26 @@ button:hover {
 
 
 /* 📱 Screen ko mobile jaisa feel dena */
-@media (max-width: 480px) {
+@media (max-width: 420px) {
   body {
     align-items: flex-start;
-    padding-top: 18px;
-  }
-
-  .calculator {
-    width: 95%;
-    max-width: 100%;
-    border-radius: 20px;
-    padding: 15px;
+    margin-left: 18px;
+    padding-left: 18px;
   }
 
   .input,
   .display {
     font-size: 22px;
-    height: 45px;
+    height: 35px;
+    width: 300px;
     border-radius: 12px;
+    background-color: red;
   }
 
+.clear{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
 
-  button {
-    height: 65px;
-    font-size: 16px;
-    border-radius: 15px;
-  }
 }
